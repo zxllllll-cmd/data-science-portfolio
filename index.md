@@ -34,13 +34,13 @@ against total bill, split by smoking status.
 
 **Visualization 1 — Average total bill by day**
 
-![Bill by Day](https://raw.githubusercontent.com/zxllllll-cmd/data-science-project/main/bill_by_day.png)
+![Bill by Day](images/bill_by_day.png)
 
 *Weekend diners consistently spend more on average.*
 
 **Visualization 2 — Tip vs total bill, smoker vs non-smoker**
 
-![Tip Scatter](https://raw.githubusercontent.com/zxllllll-cmd/data-science-project/main/tip_scatter.png)
+![Tip Scatter](images/tip_scatter.png)
 
 *The scatter plot reveals wider tip variance among smokers, suggesting behavioral
 differences worth deeper study.*
@@ -69,7 +69,7 @@ results to a Leaflet/ECharts dashboard via FastAPI and WebSocket.
 
 **Visualization — live tidal dashboard**
 
-![Shared-bike dashboard](https://raw.githubusercontent.com/zxllllll-cmd/bike-tidal-analysis/main/docs/screenshots/dashboard.png)
+![Shared-bike dashboard](images/dashboard.png)
 
 *Map of Xiamen with geofence net-inflow points (red = surplus, blue = shortage) and
 the city-wide tidal index over time.*
